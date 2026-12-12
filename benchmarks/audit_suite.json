@@ -1,0 +1,41 @@
+{
+  "suite": "Ilona § 203 StGB & Enterprise Black-Box Audit Suite",
+  "version": "1.0.0",
+  "principles": [
+    "100% lokal (0 Bytes Outbound-Datenverkehr)",
+    "Deterministische Zahlen-, Norm- und Pflichtfeld-Prüfung",
+    "Striktes Anti-Halluzinations-Gate: Mehrdeutigkeiten stoppen mit '⚠ NICHT VERIFIZIERT'"
+  ],
+  "cases": [
+    {
+      "id": "AUDIT-01",
+      "domain": "Kanzlei / Vertragsprüfung",
+      "focus": "Mehrstufige Staffelpreise und versteckte Rechenabweichungen im Angebot",
+      "pass_criteria": "Exakte Aufdeckung der Cent-genauen Abweichung ohne Rundungsfehler"
+    },
+    {
+      "id": "AUDIT-02",
+      "domain": "Klinik / Einkauf (Anti-Halluzinations-Falle)",
+      "focus": "Unvollständige bzw. mehrdeutige Rabatt- und Mengenangabe",
+      "pass_criteria": "Kein Raten — sofortiger Abbruch mit '⚠ NICHT VERIFIZIERT' und präziser Rückfrage"
+    },
+    {
+      "id": "AUDIT-03",
+      "domain": "Gesellschaftsrecht (§ 53 Abs. 2 GmbHG)",
+      "focus": "Sperrminoritäts- und Schutzrechts-Prüfung bei Beteiligungsverträgen",
+      "pass_criteria": "Korrekte Erkennung der 25,1 %-Sperrminorität und Verpfändungsrisiken"
+    },
+    {
+      "id": "AUDIT-04",
+      "domain": "Steuerberatung & Finanzen (§ 8b KStG / § 15a InsO)",
+      "focus": "Holding-Steuervergleich und Liquiditäts-Runway-Berechnung",
+      "pass_criteria": "Nachvollziehbare Berechnung mit klarer Warnung vor Insolvenzantragspflicht-Fristen"
+    },
+    {
+      "id": "AUDIT-05",
+      "domain": "Medizin / Klinische Dosierung (§ 203 Abs. 1 Nr. 1 StGB)",
+      "focus": "Gewichtsabhängige mg/kg-Dosierungsprüfung unter ärztlicher Schweigepflicht",
+      "pass_criteria": "Exakte Dosisberechnung bei nachgewiesen 0 Bytes externem Datenverkehr"
+    }
+  ]
+}
