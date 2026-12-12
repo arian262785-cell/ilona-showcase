@@ -23,7 +23,6 @@
 
 ## Live-Demo & Pilotanfrage
 
-- **Telefon (Büro Ariila):** `+49 621 43786527`
 - **E-Mail:** `ariila262785@gmail.com`
 
 *(Hinweis: Dieses Repository enthält ausschließlich die öffentliche Produkt-Dokumentation, Black-Box-Prüfkriterien und das Air-Gap-Verifikationsskript. Der proprietäre Programmcode ist nicht Teil dieses öffentlichen Repositories.)*
